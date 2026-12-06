@@ -11,6 +11,8 @@ spec:
     targetRevision: 12.2.5
     helm:
       releaseName: velero
+      # A CRD-ket az upgradeCRDs job telepiti a v1.19.0 image-bol; a chart sajat (1.18-as) CRD-it kihagyjuk.
+      skipCrds: true
       valuesObject:
         image:
           tag: v1.19.0
